@@ -1,5 +1,7 @@
-3 bit Subtracter magic file location - vlsiproject/prac/totdiff.mag 
+**Step 1 : ** 
 
-3 bit Subtracter spice file location - vlsiproject/prac/totdiff.spice
-
-3 bit Subtracter sim file location - vlsiproject/prac/totdiff.sim
+Complete the routing and placement of individual components .
+Components required for the FSM are 
+1. Subtracter 
+2. Counter 
+3. Flip Flops
