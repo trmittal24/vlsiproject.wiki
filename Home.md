@@ -1,4 +1,4 @@
-**Step 1 : ** 
+**Step 1:** 
 
 Complete the routing and placement of individual components .
 Components required for the FSM are 
